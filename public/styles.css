@@ -373,18 +373,6 @@ h1 {
   color: #fff;
 }
 
-.btn-ghost {
-  background: transparent;
-  color: var(--ink);
-  border-color: var(--line);
-}
-
-.btn-ghost:hover {
-  border-color: var(--ink);
-  background: transparent;
-  color: var(--ink);
-}
-
 .block {
   margin-top: clamp(56px, 8vw, 84px);
   padding-top: clamp(28px, 4vw, 40px);
@@ -1069,61 +1057,5 @@ h1 {
     width: auto;
     height: auto;
     border-radius: 16px;
-  }
-}
-
-@media print {
-  :root {
-    --bg: #fff;
-    --surface: #fff;
-    --ink: #000;
-    --text: #111;
-    --muted: #444;
-    --line: #ccc;
-    --accent: #000;
-  }
-
-  body {
-    font-size: 10.5pt;
-    line-height: 1.5;
-  }
-
-  .rail,
-  .chat,
-  .draft-badge,
-  .actions,
-  .skip,
-  .foot {
-    display: none !important;
-  }
-
-  .layout {
-    display: block;
-    max-width: none;
-    padding: 0;
-  }
-
-  main {
-    max-width: none;
-    padding: 0;
-  }
-
-  .block {
-    margin-top: 26px;
-    padding-top: 16px;
-  }
-
-  .entry,
-  .card {
-    break-inside: avoid;
-  }
-
-  .card {
-    border-color: #ccc;
-  }
-
-  a {
-    text-decoration: none;
-    color: #000;
   }
 }

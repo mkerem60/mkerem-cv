@@ -139,7 +139,7 @@ cv-site/
 │   ├── chat.js          # prompt, sağlayıcı çağrısı, SSS motoru
 │   └── limits.js        # karakter ve istek sınırları
 ├── public/
-│   ├── styles.css       # tema, koyu mod, yazdırma
+│   ├── styles.css       # tema, koyu mod
 │   ├── app.js           # sohbet paneli, sayaç, dil
 │   └── favicon.svg
 ├── scripts/mock-llm.js  # yerel test için sahte sağlayıcı
@@ -165,4 +165,3 @@ curl -N -X POST http://127.0.0.1:4174/api/chat \
 - Sohbet geçmişi yalnızca sekmede tutulur, kaydedilmez.
 - Hız sınırı bellek içi ve örnek başına.
 - Ücretsiz Render servisi uykuya geçer (yukarıya bak).
-- Yazdırma çıktısı için tarayıcının "PDF olarak kaydet" akışı kullanılabilir.

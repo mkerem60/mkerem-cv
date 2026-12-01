@@ -28,8 +28,6 @@
     sections.forEach((section) => observer.observe(section));
   }
 
-  $('[data-print]')?.addEventListener('click', () => window.print());
-
   const chat = $('[data-chat]');
   if (!chat) return;
 
