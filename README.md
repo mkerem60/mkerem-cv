@@ -1,5 +1,7 @@
 # CV + Rehber
 
+🌐 **Canlı site:** [mkerem-cv.onrender.com](https://mkerem-cv.onrender.com) · [Sayfanın İngilizce hâli](https://mkerem-cv.onrender.com/?lang=en)
+
 Tek sayfalık, iki dilli (TR/EN) bir CV sitesi ve CV hakkında soru yanıtlayan küçük bir yapay zekâ rehberi.
 **Sıfır npm bağımlılığı**, tek Node süreci, Render'ın ücretsiz planı için hazır.
 
@@ -84,7 +86,7 @@ E-posta alanı boşsa sitedeki tüm iletişim bağlantıları GitHub'a yönlenir
 1. Projeyi GitHub'a push et (`gh repo create` ya da tarayıcıdan).
 2. Render Dashboard → **New → Blueprint** → repoyu seç.
 3. Render `render.yaml`'ı okur; `GEMINI_API_KEY` sorulduğunda yapıştır (boş bırakırsan SSS modu).
-4. Deploy bitince `https://<servis>.onrender.com` açılır.
+4. Deploy bitince site `https://mkerem-cv.onrender.com` adresinde açılır.
 
 Manuel kurulum tercih edersen: **Runtime** Node, **Build** boş/`npm install`,
 **Start** `npm start`, **Health check** `/healthz`.
