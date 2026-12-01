@@ -1,0 +1,14 @@
+# Bağımlılıklar
+node_modules/
+
+# Sırlar — asla commit edilmez
+.env
+.env.local
+.env.*.local
+keys.txt
+
+# İşletim sistemi / editör
+.DS_Store
+*.log
+.vscode/
+.idea/

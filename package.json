@@ -1,0 +1,14 @@
+{
+  "name": "cv-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "İki dilli tek sayfalık CV sitesi ve CV hakkında konuşan yapay zekâ rehberi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

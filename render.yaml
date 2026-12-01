@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: mkerem-cv
+    runtime: node
+    plan: free
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: LLM_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false
